@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# AWS
+.aws-sam/
+cdk.out/
+.serverless/
+
+# Logs
+*.log
+
+# Media / large artifacts (raw recordings, VOD dumps)
+*.mp4
+*.mkv
+*.ts
+*.srt
+*.jsonl
